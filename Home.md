@@ -4,5 +4,5 @@ This wiki is the main source of documentation for developers working with (or co
 | About homes                                          | Setup Guide                            | Technical Documentation                               |
 |------------------------------------------------------|----------------------------------------|-------------------------------------|
 | <img src="https://cdn.pixabay.com/photo/2017/01/10/23/01/seo-1970475_960_720.png" width = "75" height = "75"/>| <img src="https://cdn.pixabay.com/photo/2017/03/08/14/20/flat-2126882_960_720.png" width = "75" height = "75"/>| <img src="https://cdn.pixabay.com/photo/2017/03/08/14/20/flat-2126884_960_720.png" width = "75" height = "75"/>|
-| link                                                 | link                                   | link                                                  |
+| [About homes](https://github.com/java24july-ank-meh/homes/wiki/Homes-Overview)                                                 | link                                   | link                                                  |
 | Introducing homes - why we built it and what it does | A step-by-step guide to running homes | Detailed documentation on homes and its microservices |
