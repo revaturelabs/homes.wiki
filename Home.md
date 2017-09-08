@@ -1,7 +1,7 @@
 # Welcome to the homes wiki!
 This wiki is the main source of documentation for developers working with (or contributing to) the homes project.
 
-##Quick Navigation
+## Quick Navigation
 | About homes                                          | Setup Guide                            | Technical Documentation                               |
 |------------------------------------------------------|----------------------------------------|-------------------------------------|
 | <img src="https://cdn.pixabay.com/photo/2017/01/10/23/01/seo-1970475_960_720.png" width = "75" height = "75"/>| <img src="https://cdn.pixabay.com/photo/2017/03/08/14/20/flat-2126882_960_720.png" width = "75" height = "75"/>| <img src="https://cdn.pixabay.com/photo/2017/03/08/14/20/flat-2126884_960_720.png" width = "75" height = "75"/>|
