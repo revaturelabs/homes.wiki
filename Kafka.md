@@ -1,0 +1,2 @@
+## 1. Overview
+Apache Kafka provides messaging across microservices within the homes application. This allows object sharing across microservices where each has a separate database. Using Kafka messaging we are able to share resources among microservices and uphold referential integrity.
