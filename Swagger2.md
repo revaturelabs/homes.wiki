@@ -23,6 +23,19 @@ To integrate swagger into a SpringBoot application first the proper dependencies
 ### 2.2 ApplicationContext
 The next step is to enable swagger2 in the ApplicationContext class. After enabling swagger, a docket bean is created to specify the documentation and path of the REST controllers we desire to document.
 ```
+import static springfox.documentation.builders.PathSelectors.regex;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.ComponentScan;
+
+import springfox.documentation.builders.RequestHandlerSelectors;
+import springfox.documentation.spi.DocumentationType;
+import springfox.documentation.spring.web.plugins.Docket;
+import springfox.documentation.swagger2.annotations.EnableSwagger2;
+
+
 @SpringBootApplication
 @EnableSwagger2
 public class SpringSwaggerApplication {
