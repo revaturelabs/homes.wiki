@@ -41,4 +41,4 @@ public class KafkaDemoApplication implements CommandLineRunner {
 
 }
 ```
-This example demonstrates how to send strings as messages. The KafkaTemplate allows for sending of messages while the KafkaListener is waiting to receive messages with the key myTopic.
+This example demonstrates how to send strings as messages. The KafkaTemplate defines the key value pairs of messages, in this case, it is <String,String>. This allows for sending of messages using the KafkaTemplate while the KafkaListener is waiting to receive messages with the key myTopic.
