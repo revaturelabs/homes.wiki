@@ -1,1 +1,2 @@
-zuul
+## Overview
+A gateway provider is necessary to access all the services provided by the homes microservice ecosystem. In homes, Zuul is used as the gateway to provide routes to each service. Each route maps to REST endpoints of a microservice and provides the path for a client to access them.
