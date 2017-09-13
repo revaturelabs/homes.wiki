@@ -15,3 +15,6 @@ In the above diagram, the work flow for Oauth2 with Slack is displayed. To begin
 * [chat.postMessage](https://api.slack.com/methods/chat.postMessage): method used to send a message to a channel
 * [users.list](https://api.slack.com/methods/users.list): method used to find a user's Slack id
 * [users.admin.invite](https://github.com/ErikKalkoken/slackApiDoc/blob/master/users.admin.invite.md) : method used to invite a user to the Slack Team
+* [conversations.open](https://api.slack.com/methods/conversations.open): method used to open or retrieve a direct message channel
+* [users.info](https://api.slack.com/methods/users.info): method used to retrieve user info
+* [channels.kick](https://api.slack.com/methods/channels.kick): method used to kick a user from a channel
