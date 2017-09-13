@@ -1,7 +1,15 @@
 ## 1. Overview
 Apache Kafka provides messaging across microservices within the homes application. This allows object sharing across microservices. Using Kafka messaging we are able to share resources among microservices and uphold referential integrity.
 
-## 2. Simple Example
+## 2. Dependency
+```
+<dependency>
+    <groupId>org.springframework.kafka</groupId>
+    <artifactId>spring-kafka</artifactId>
+</dependency>
+```
+
+## 3. Simple Example
 ```
 @SpringBootApplication
 public class KafkaDemoApplication implements CommandLineRunner {
