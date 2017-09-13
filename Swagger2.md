@@ -1,5 +1,5 @@
 ## 1. Overview
-Swagger or OpenAPI Specification allows for helpful documentation of the RESTful in each service of homes. Additionally Swagger allows for testing of these calls with swagger-ui. This allows for a visual representation of each REST call as well as the ability to create a call to that service directly from swagger-ui.
+Swagger or OpenAPI Specification allows for helpful documentation of the REST endpoints in each service of homes. Additionally Swagger allows for testing of these calls with swagger-ui. This allows for a visual representation of each REST call as well as the ability to create a call to that service directly from swagger-ui.
 
 ## 2. Setup
 ### 2.1 Dependencies
