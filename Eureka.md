@@ -1,1 +1,2 @@
-Eureka
+## 1. Overview
+Eureka is used for dynamic service discovery and acts as a registry for those services. [Zuul](https://github.com/java24july-ank-meh/homes/wiki/Zuul) can then access eureka to create routes for each registered service. This creates dynamic routing through eureka.
