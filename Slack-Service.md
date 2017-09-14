@@ -1,1 +1,2 @@
 ## 1. Overview
+Slack integration into homes is established by a microservice developed to handle all Slack API calls. THe Slack service is a spring boot application composed of rest controllers for executing Slack API methods and a helper class to provide proper parameters for the Slack API methods. In practice, the Slack service offers the ability to create, update and delete a channel, authentication for users using Oauth2 and automatic email invitations to new users of homes. In addition, Slack service enables messaging to channels and users.
