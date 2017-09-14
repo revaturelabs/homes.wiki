@@ -1,5 +1,5 @@
 # OverView
- Before integrating Slack into the application it was necessary to create a Slack App and attach it to a Slack Team in order to access the Slack API. Slack integration for the Revature Housing Managment System was handled through Oauth2 and HTTP requests to the Slack API. Through Ouath2, an access token is obtained from slack allowing our application to make requests to slack on behalf of the user.
+ Before integrating Slack into the application it was necessary to create a Slack App and attach it to a Slack Team in order to access the Slack API. Slack integration for homes was handled through Oauth2 and HTTP requests to the Slack API. Through Ouath2, an access token is obtained from slack allowing our application to make requests to slack on behalf of the user.
 
 ## Slack Oauth2
 ![](https://a.slack-edge.com/bfaba/img/api/slack_oauth_flow_diagram@2x.png)
