@@ -30,4 +30,4 @@ public class SimpleApplication {
   }
 }
 ```
-The SimpleApplication class, a REST controller, ensures that return values from @RequestMapping methods in this class will be automatically converted appropriately and written directly to the HTTP response.
+The SimpleApplication class, a REST controller, ensures that return values from @RequestMapping methods will be automatically converted appropriately and written directly to the HTTP response.
