@@ -5,9 +5,9 @@ Javadoc is a tool for generating API documentation in HTML format from doc comme
 
 Javadocs are hip and super coolioolio because they can be auto generated. But to make them actually useful we need to comment our code in a special way. Here's how:
 
-##1
+## 1
 
-##2
+## 2
 
 
 alt+shift+j
