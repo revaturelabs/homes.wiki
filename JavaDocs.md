@@ -29,5 +29,5 @@ Pat yourself on the back.
 # Why?
 plz
 
-## Example
-![](https://docs.oracle.com/javase/8/docs/api/java/util/ArrayList.html)
+## [Example](https://docs.oracle.com/javase/8/docs/api/java/util/ArrayList.html)
+
