@@ -3,9 +3,11 @@ Javadoc is a tool for generating API documentation in HTML format from doc comme
 
 # How?
 
-Javadocs are hip and super coolioolio because they can be auto generated. But to make them actually useful we need to comment our code in a special way. Here's how:
+Javadocs are hip and super coolioolio because they can be auto generated. But to make them actually useful we need to comment our code. JavaDocs requires comments to be formatted a certain way and to include special tags, but Eclipse can generate JavaDoc comment templates for us so we don't need to worry about all that.
 
 ## 1
+Put your cursor in
+
 
 ## 2
 
