@@ -18,3 +18,4 @@ In the above diagram, the work flow for Oauth2 with Slack is displayed. To begin
 * [users.admin.invite](https://github.com/ErikKalkoken/slackApiDoc/blob/master/users.admin.invite.md) : method used to invite a user to the Slack Team
 * [users.info](https://api.slack.com/methods/users.info): method used to retrieve user info
 * [conversations.open](https://api.slack.com/methods/conversations.open): method used to open or retrieve a direct message channel
+* [conversations.open](https://api.slack.com/methods/mpim.open): method used to open or retrieve a group message channel
