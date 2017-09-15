@@ -10,4 +10,4 @@ Developed to streamline Revature's associate housing program, homes utilizes mic
 To learn more about homes please contact Revature. This wiki is primarily designed for developers contributing to homes. Sections include:
 * [About homes](https://github.com/java24july-ank-meh/homes/wiki/Homes-Overview): (this section) Introducing homes - why we built it and what it does
 * [Setup Guide](https://github.com/java24july-ank-meh/homes/wiki/Setting-Up-homes): A step-by-step guide to running homes
-* Technical Documentation: [Technical Documentation](https://github.com/java24july-ank-meh/homes/wiki/homes-Technical-Documentation) : Detailed documentation on homes and its microservices
+* [Technical Documentation](https://github.com/java24july-ank-meh/homes/wiki/homes-Technical-Documentation) : Detailed documentation on homes and its microservices
