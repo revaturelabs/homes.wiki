@@ -12,7 +12,11 @@ homes architecture.
 ### 4.5 [Slack Service](https://github.com/java24july-ank-meh/homes/wiki/Slack-Service)
 ### 4.6 [Unit Service](https://github.com/java24july-ank-meh/homes/wiki/Unit-Service)
 ## 5. Composite Services
-### 5.1
+### 5.1 [Complex Composite](https://github.com/java24july-ank-meh/homes/wiki/Complex-Composite)
+### 5.2 [Profile Composite](https://github.com/java24july-ank-meh/homes/wiki/Profile-Composite)
+### 5.3 [Request Composite](https://github.com/java24july-ank-meh/homes/wiki/Request-Composite)
+### 5.4 [Resident Composite](https://github.com/java24july-ank-meh/homes/wiki/Resident-Composite)
+### 5.5 [Unit Composite](https://github.com/java24july-ank-meh/homes/wiki/Unit-Composite)
 ## 6. [Slack API](https://github.com/java24july-ank-meh/homes/wiki/Slack-API)
 ## 7. [Swagger2](https://github.com/java24july-ank-meh/homes/wiki/Swagger2)
 ## 8. [JavaDocs](https://github.com/java24july-ank-meh/homes/wiki/JavaDocs)
