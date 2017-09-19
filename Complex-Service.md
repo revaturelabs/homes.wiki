@@ -12,6 +12,7 @@ The complex service provides the information about the complex, the unit, and th
 Utilizing Spring Data to connect to the entities in the database and mapped them with the classes in the model package. Through the use of JPA repository, in the background create the DAOs for the basic CRUD methods.
 
     public interface ComplexRepository extends JpaRepository<Complex, Integer> {
+        //Enter here customizable queries
     }
  
 
