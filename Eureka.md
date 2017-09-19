@@ -28,4 +28,4 @@ public class Application {
 
 }
 ```
-As long as Spring Cloud Netflix and Eureka Core are on the classpath any Spring Boot application with @EnableEurekaClient specifying our Eureka server will try to contact the Eureka server on http://localhost:8086.
+As long as Spring Cloud Netflix and Eureka Core are on the classpath any Spring Boot application with @EnableEurekaClient specifying our Eureka server will try to contact the Eureka server on http://localhost:8086/eureka.
