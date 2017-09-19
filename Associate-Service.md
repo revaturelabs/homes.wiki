@@ -6,40 +6,40 @@ Associate Service provides the basis for information about an associate particip
 ### 2.1 Database
 <!-- table diagram and a little about it-->
 ![](https://github.com/java24july-ank-meh/homes/blob/master/wiki-resources/2017-09-19%20(1).png?raw=true)  
-ASSOCIATE_ID - reference id for the associate  
-ABOUT - an about that the associate can write for themselves  
-EMAIL - an associates email  
-FIRST_NAME - an associates first name  
-LAST_NAME - an associates last name  
-GENDER - an associates gender  
-OFFICE_ID - the id of the office that an associate is training in  
-PHONE - an associates phone number  
-SLACK_ID - the slack id relating to the associates slack account  
-UNIT_ID -  the id of the unit that the associate is staying in  
-HAS_CAR - Indicates if a resident has a car for apartment matching with non car owners  
-MOVE_IN_DATE - the date the associate is scheduled to arrive to receive their housing assignment  
-MOVE_OUT_DATE - the date the associate will move out by  
-HOUSING_AGREED - the date the associate signed their housing agreement. null indicates they have not signed yet  
-HAS_KEYS - the date the resident picked up keys to their current assignment. null indicates they have turned in their keys 
+* ASSOCIATE_ID : reference id for the associate  
+* ABOUT : an about that the associate can write for themselves  
+* EMAIL :  an associates e-mail  
+* FIRST_NAME : an associates first name  
+* LAST_NAME : an associates last name  
+* GENDER : an associates gender  
+* OFFICE_ID : the id of the office that an associate is training in  
+* PHONE :  an associates phone number  
+* SLACK_ID : the slack id relating to the associates slack account  
+* UNIT_ID :  the id of the unit that the associate is staying in  
+* HAS_CAR : indicates if a resident has a car for apartment matching with non car owners  
+* MOVE_IN_DATE : the date the associate is scheduled to arrive to receive their housing assignment  
+* MOVE_OUT_DATE : the date the associate will move out from the housing assignment   
+* HOUSING_AGREED : the date the associate signed their housing agreement. null indicates they have not signed yet  
+* HAS_KEYS : the date the resident picked up keys to their current assignment. null indicates they have turned in their keys 
 or have not picked them up yet. Used mostly when transferring.  
 ### 2.2 Spring Data
 <!--example code and summary-->
 ```
-public Associate findByAssociateId(Long id);
+public Associate findByAssociateId(Long id);    //returns an associate based on associateId
 ```
-returns an associate based on associateId
+
 ```
-public Associate findByEmail(String email);
+public Associate findByEmail(String email);     //returns an associate based on email
 ```
-returns an associate based on email
+
 ```
-public List<Associate> findByUnitId(Long id);
+public List<Associate> findByUnitId(Long id);   //returns a list of associates based on the unitId
 ```
-returns a list of associates based on the unitId
+
 ```
-public void deleteByAssociateId(Long id);
+public void deleteByAssociateId(Long id);       //deletes and associate based on associate id
+
 ```
-deletes and associate based on associate id
 
 ## 3. Middle Tier
 ### 3.1 Rest Controllers
