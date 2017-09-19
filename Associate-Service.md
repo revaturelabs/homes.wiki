@@ -1,6 +1,6 @@
 ## 1. Overview
 <!--Give a brief summary-->
-The Associate Service provides the bbasis for information about an associate participating in Revature Housing.
+Associate Service provides the basis for information about an associate participating in Revature Housing.
 ## 2. Back-End
 
 ### 2.1 Database
