@@ -6,7 +6,7 @@ You have probably seen a javadoc before, they look like this:
 
 # How?
 
-Javadocs are hip and super coolioolio because they can be auto generated. But to make them actually useful we need to comment our code. JavaDocs requires comments to be formatted a certain way and to include special tags. But Eclipse can generate JavaDoc comment templates for us, so we don't need to worry about all that.
+Javadocs are useful in the documentation process because they can be auto generated. To properly use JavaDocs requires comments in the code to be formatted a certain way and to include special tags. Using Eclipse JavaDoc comment templates can be generated for the code.
 
 
 1. Place your cursor in the location of a **class**, **method** or **field** declaration.
@@ -21,8 +21,6 @@ Javadocs are hip and super coolioolio because they can be auto generated. But to
 
 6. Pat yourself on the back.
 
-# Why?
-plz
-
-## [Example](https://docs.oracle.com/javase/8/docs/api/java/util/ArrayList.html)
+# Example 
+From the link [here](https://docs.oracle.com/javase/8/docs/api/java/util/ArrayList.html) an example of the documents generated using JavaDocs can be viewed.
 
