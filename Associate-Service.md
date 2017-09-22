@@ -41,7 +41,7 @@ public void deleteByAssociateId(Long id);       //deletes and associate based on
 
 ```
 
-## 3. Middle Tier
+## 3. Middle-Tier
 ### 3.1 Rest Controllers
 <!-- summarize and give code example -->
 ```
