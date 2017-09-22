@@ -19,7 +19,7 @@ public class Application {
 
   @RequestMapping("/")
   public String home() {
-    return "Hello World";
+    return "Welcome to Homes application";
   }
 
   public static void main(String[] args) {
