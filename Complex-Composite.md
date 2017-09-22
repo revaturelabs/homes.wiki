@@ -2,7 +2,7 @@
 <!--Give a brief summary-->
 The Complex Composite provides functions for the complexes tab of the manager page, such as providing occcupancy numbers and adding associates to units.
 
-## 3. Middle Tier
+## 3. Middle-Tier
 ### 3.1 Business Logic
 <!-- summarize and give code example -->
 ```
