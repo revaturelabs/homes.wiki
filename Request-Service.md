@@ -7,8 +7,12 @@
 ### 2.2 Spring Data
 <!--example code and summary-->
 ```
-example code wow
-so cool
+public interface MaintenanceRepository extends JpaRepository<Maintenance, Integer>
+{
+public List<Maintenance> findByUnitId(int unitId);
+	
+	public Maintenance findByMaintenanceId(int maintenanceId);
+}
 ```
 
 ## 3. Middle Tier
