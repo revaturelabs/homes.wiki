@@ -1,4 +1,4 @@
-# Wha?
+# What?
 documentation.js is a documentation generator for JavaScript code. It works with JS comments and tags to produce a formatted document for each JavaScript file. 
 # How
 1. documentation.js is easy to use. Just install it on your local environment using 
