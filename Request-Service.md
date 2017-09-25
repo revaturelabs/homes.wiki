@@ -9,9 +9,16 @@
 ```
 public interface MaintenanceRepository extends JpaRepository<Maintenance, Integer>
 {
-public List<Maintenance> findByUnitId(int unitId);
+        public List<Maintenance> findByUnitId(int unitId);
 	
 	public Maintenance findByMaintenanceId(int maintenanceId);
+}
+
+public interface SupplyRepository extends JpaRepository<Supply, Integer> {
+
+	List<Supply> findByUnitId(int supplyId);
+
+	Supply findBySupplyId(int supplyId);
 }
 ```
 
